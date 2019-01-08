@@ -1,0 +1,1 @@
+The target finder uses several filters to identify which pixels are a part of a target in an image and then convert them to targets with real-world measurements.
