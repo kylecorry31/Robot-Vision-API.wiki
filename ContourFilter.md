@@ -1,0 +1,1 @@
+Contour filters are used to identify contours (solid shapes) in an image and decide which ones may look like a target and which are just noise.
