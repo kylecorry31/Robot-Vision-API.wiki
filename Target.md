@@ -1,0 +1,1 @@
+Targets are typically FRC vision targets which are detected in an image. A Target provides several calculations about the target, such as its angle from the camera and skew (or rotation). 
