@@ -1,0 +1,1 @@
+Camera settings are used by several layers of the Robot Vision API to create accurate estimates for target locations.
